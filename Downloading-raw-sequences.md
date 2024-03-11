@@ -19,7 +19,7 @@ ERR775904
 ERR775906
 ```
 ### To download and split the sequences
-I used both `prefetch` and `fastq-dump` commands to download the files and split the into r1 and r2
+I used both `prefetch` and `fastq-dump` commands to download the files and split them into r1 and r2
 I used the following script;
 ```
 #!/bin/bash
