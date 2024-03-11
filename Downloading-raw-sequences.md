@@ -33,3 +33,26 @@ fastq-dump --gzip --skip-technical --readids --read-filter pass --dumpbase --spl
 done
 ```
 **NB** activate sra environment before bashing the script 
+> Output results
+```
+ERR775888_pass_1.fastq.gz
+ERR775888_pass_2.fastq.gz
+ERR775884_pass_1.fastq.gz
+ERR775884_pass_2.fastq.gz
+ERR775890_pass_1.fastq.gz
+ERR775890_pass_2.fastq.gz
+ERR775891_pass_1.fastq.gz
+ERR775891_pass_2.fastq.gz
+ERR775894_pass_1.fastq.gz
+ERR775894_pass_2.fastq.gz
+ERR775898_pass_1.fastq.gz
+ERR775898_pass_2.fastq.gz
+ERR775999_pass_1.fastq.gz
+ERR775999_pass_2.fastq.gz
+ERR775902_pass_1.fastq.gz
+ERR775902_pass_2.fastq.gz
+ERR775904_pass_1.fastq.gz
+ERR775904_pass_2.fastq.gz
+ERR775906_pass_1.fastq.gz
+ERR775906_pass_2.fastq.gz
+```
