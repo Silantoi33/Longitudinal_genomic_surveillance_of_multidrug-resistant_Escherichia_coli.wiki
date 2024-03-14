@@ -57,4 +57,27 @@ To install Spades
 My script for assembling raw reads using spades didnt work. I used wildcards to involve all the reads even tried for two reads but it did not worked. Therefore i decided to take my time and named all the reads in the spades command and i worked.
 This is the command that i used.
 `conda activate spades`
-`spades.py 
+```
+spades.py -1 ERR775888_pass_1.fastq.gz -2 ERR775888_pass_2.fastq.gz -1 ERR775884_pass_1.fastq.gz -2 ERR775884_pass_2.fastq.gz -1 ERR775890_pass_1.fastq.gz -2 ERR775890_pass_2.fastq.gz -1 ERR775891_pass_1.fastq.gz -2 ERR775891_pass_2.fastq.gz -1 ERR775894_pass_1.fastq.gz -2 ERR775894_pass_2.fastq.gz -1 ERR775898_pass_1.fastq.gz -2 ERR775898_pass_2.fastq.gz -1 ERR775999_pass_1.fastq.gz -2 ERR775999_pass_2.fastq.gz -1 ERR775902_pass_1.fastq.gz -2 ERR775902_pass_2.fastq.gz -1 ERR775904_pass_1.fastq.gz -2 ERR775904_pass_2.fastq.gz -1 ERR775906_pass_1.fastq.gz -2 ERR775906_pass_2.fastq.gz -o spades-assembled
+```
+> Output results
+```
+assembly_graph_after_simplification.gfa 
+assembly_graph_with_scaffolds.gfa  
+contigs.fasta  
+dataset.info        
+K21  
+K55   
+params.txt 
+run_spades.yaml  
+scaffolds.paths  
+tmp
+assembly_graph.fastg                     
+before_rr.fasta                    
+contigs.paths  
+input_dataset.yaml  
+K33  misc  
+pipeline_state .py           
+scaffolds.fasta 
+spades.log
+```
