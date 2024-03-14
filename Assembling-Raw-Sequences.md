@@ -81,3 +81,5 @@ pipeline_state .py
 scaffolds.fasta 
 spades.log
 ```
+
+`contigs.fasta` and `scaffolds.fasta` files has all the assembled sequences.
