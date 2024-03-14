@@ -54,7 +54,7 @@ The `contigs.fa` file has all the assembled sequences
 ### Assembling using Spades v3.15.5
 To install Spades
 `conda create -n spades -c bioconda spades`
-My script for assembling raw reads using spades didnt work. I used wildcards to involve all the reads even tried for two reads but it did not worked. Therefore i decided to take my time and named all the reads in the spades command and i worked.
+My script for assembling raw reads using spades didnt work. I used wildcards to involve all the reads and even tried for two reads but it did not worked. Therefore i decided to take my time and named all the reads in the spades command and it worked.
 This is the command that i used.
 `conda activate spades`
 ```
@@ -83,3 +83,66 @@ spades.log
 ```
 
 `contigs.fasta` and `scaffolds.fasta` files has all the assembled sequences.
+
+# Genome Assembly Evaluation using Quast
+Quast (QUality ASsessment Tool) is a genome assembly evaluation tool. After assembling raw reads quast assess the quality of the assembly. Results are in two format; html and pdf format. For pdf version install Matplotlip in your terminal for visualization.
+
+To install `conda create -n quast -c bioconda quast`
+
+To run quast `cd` to the directory where your assembled file is or add path to where your assembled files are and execute the command.
+
+Command used
+```
+quast.py contigs.fasta
+```
+or 
+```
+quast.py /home/sequser/SILANTOI/miniproject/ecoli-project/spades-assembled contigs.fasta
+````
+> Output results
+```
+asic_stats  
+icarus.html  
+icarus_viewers  
+quast.log  
+report.html  
+report.pdf  
+report.tex  
+report.tsv  
+report.txt  
+transposed_report.tex  
+transposed_report.tsv  
+transposed_report.txt
+```
+If you `less report.txt` you will find a summary of basic assembly statistics. 
+> Quast report
+`less report.txt`
+>> Output
+```
+ll statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                    contigs 
+# contigs (>= 0 bp)         31109   
+# contigs (>= 1000 bp)      1790    
+# contigs (>= 5000 bp)      160     
+# contigs (>= 10000 bp)     54      
+# contigs (>= 25000 bp)     11      
+# contigs (>= 50000 bp)     0       
+Total length (>= 0 bp)      10864108
+Total length (>= 1000 bp)   4553045 
+Total length (>= 5000 bp)   1751723 
+Total length (>= 10000 bp)  998395  
+Total length (>= 25000 bp)  355651  
+Total length (>= 50000 bp)  0       
+# contigs                   4566    
+Largest contig              42886   
+Total length                6470264 
+GC (%)                      49.51   
+N50                         1658    
+N90                         626     
+auN                         5389.6  
+L50                         747     
+L90                         3410    
+# N's per 100 kbp           0.00
+Other files has graphs and histogram showing the distibution of contig lengths in the assembly.
+```
