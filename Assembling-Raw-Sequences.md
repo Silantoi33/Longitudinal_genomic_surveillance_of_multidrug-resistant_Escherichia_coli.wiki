@@ -50,3 +50,11 @@ spades_output
 stats.txt
 ```
 The `contigs.fa` file has all the assembled sequences
+
+### Assembling using Spades v3.15.5
+To install Spades
+`conda create -n spades -c bioconda spades`
+My script for assembling raw reads using spades didnt work. I used wildcards to involve all the reads even tried for two reads but it did not worked. Therefore i decided to take my time and named all the reads in the spades command and i worked.
+This is the command that i used.
+`conda activate spades`
+`spades.py 
