@@ -144,5 +144,5 @@ auN                         5389.6
 L50                         747     
 L90                         3410    
 # N's per 100 kbp           0.00
-Other files has graphs and histogram showing the distibution of contig lengths in the assembly.
 ```
+Other files have graphs and histogram showing the distibution of contig lengths in the assembly.
