@@ -119,7 +119,7 @@ If you `less report.txt` you will find a summary of basic assembly statistics.
 `less report.txt`
 >> Output
 ```
-ll statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
 
 Assembly                    contigs 
 # contigs (>= 0 bp)         31109   
