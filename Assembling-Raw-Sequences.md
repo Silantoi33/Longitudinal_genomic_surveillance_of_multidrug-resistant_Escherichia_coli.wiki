@@ -84,6 +84,12 @@ spades.log
 
 `contigs.fasta` and `scaffolds.fasta` files has all the assembled sequences.
 
+**To check the no of sequences in Fasta File use the following command** `grep -c '^>' contigs.fasta`
+> Output
+```
+29982
+```
+
 # Genome Assembly Evaluation using Quast
 Quast (QUality ASsessment Tool) is a genome assembly evaluation tool. After assembling raw reads quast assess the quality of the assembly. Results are in two format; html and pdf format. For pdf version install Matplotlip in your terminal for visualization.
 
