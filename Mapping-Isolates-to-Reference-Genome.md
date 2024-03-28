@@ -125,4 +125,25 @@ Like this
 | ...           | ... | ...| ... | ... | ...  | ...    | ...  | ...    | ...                  |
 ```
 
+# AMR Detection using resfinder
+First `conda activate abricate`
 
+Run 
+```
+abricate -db resfinder --csv contigs.fa > isolates.csv
+```
+`less isolates.csv`
+> Output
+```
+| File        | Sequence                           | Start | End  | Strand | Gene       | Coverage    | Coverage Map | Gaps | % Coverage | % Identity | Database  | Accession | Product      | Resistance                                                   |
+|-------------|-----------------------------------|-------|------|--------|------------|-------------|--------------|------|------------|------------|-----------|-----------|--------------|--------------------------------------------------------------|
+| contigs.fa  | NODE_16007_length_1027_cov_51.658226 | 250   | 1057 | -      | mph(A)_2   | 115-921/921 | .=======/====== | 1/1  | 87.62      | 99.63      | resfinder | U36578    | mph(A)       | Azithromycin;Erythromycin;Spiramycin;Telithromycin            |
+| contigs.fa  | NODE_17146_length_688_cov_56.638081  | 40    | 639  | +      | aac(6')-Ib-cr_1 | 1-600/600   | =============== | 0/0  | 100.00     | 100.00     | resfinder | DQ303918  | aac(6')-Ib-cr | Ciprofloxacin                                                |
+| contigs.fa  | NODE_26866_length_1379_cov_64.930382 | 1     | 818  | +      | blaOXA-1_1 | 14-831/831   | =============== | 0/0  | 98.44      | 100.00     | resfinder | HQ170510  | blaOXA-1     | Amoxicillin;Amoxicillin+Clavulanic_acid;Ampicillin;Ampicillin+Clavulanic_acid;Cefepime;Piperacillin;Piperacillin+Tazobactam |
+```
+We found three genes.
+- Gene **`mph(A)_2`** was found in the sequence **`NODE_16007_length_1027_cov_51.658226`**. It covers positions 250 to 1057 on the negative strand. The coverage is reported as 115-921/921 with a coverage map of .=======/======. There is 1 gap reported. The gene has a coverage percentage of 87.62% and an identity of 99.63%. It confers resistance to Azithromycin, Erythromycin, Spiramycin, and Telithromycin.
+
+- Gene **`aac(6')-Ib-cr_1`** was found in the sequence **`NODE_17146_length_688_cov_56.638081`**. It covers positions 40 to 639 on the positive strand. The coverage is reported as 1-600/600 with a coverage map of ===============. There are no gaps reported. The gene has a coverage percentage of 100.00% and an identity of 100.00%. It confers resistance to Ciprofloxacin.
+
+- Gene **`blaOXA-1_1`** was found in the sequence **`NODE_26866_length_1379_cov_64.930382`**. It covers positions 1 to 818 on the positive strand. The coverage is reported as 14-831/831 with a coverage map of ===============. There are no gaps reported. The gene has a coverage percentage of 98.44% and an identity of 100.00%. It confers resistance to Amoxicillin, Amoxicillin+Clavulanic_acid, Ampicillin, Ampicillin+Clavulanic_acid, Cefepime, Piperacillin, and Piperacillin+Tazobactam.
