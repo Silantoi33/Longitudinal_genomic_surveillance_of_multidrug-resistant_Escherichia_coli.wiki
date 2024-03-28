@@ -79,6 +79,7 @@ smalt map -f sam -o alignment.sam ERR718783.fasta_reference_index contigs.fa
 The mapping results are in the file `alignment.sam`.
 
 **3. Converting sam file to bam format and sorting it**
+
 After mapping sequencing reads with `smalt`, use `samtools` to process the resulting SAM/BAM files for downstream analyses.
 
 **Converting sam to bam file**
