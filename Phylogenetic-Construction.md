@@ -17,5 +17,15 @@ cat contigs.fa ERR718783.fasta > combined_sequences.fa
 ```
 - Align the combined sequences
 ```
-mafft --auto combined_sequences.fa > aligned_sequences.fa
+mafft --auto combined_sequences.fa > aligned_sequence-s.fa
+```
+
+**2. Phylogeny Construction Using RAXML-ng**
+- Install raxml-ng
+```
+conda create -n raxml-ng -c bioconda raxml-ng
+```
+- Run using `aligned_sequence-s.fa`
+```
+raxml-ng --msa aligned_sequence-s.fa --model GTR+G --tree pars{10} --bs-trees 100 --threads 20 --prefix output_tree --all
 ```
